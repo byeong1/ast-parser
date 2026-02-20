@@ -1,0 +1,39 @@
+{
+  "classificationRules": [
+    { "pattern": "nestjs", "group": "NestJS" },
+    { "pattern": "prisma", "group": "Prisma" },
+    { "pattern": "service", "group": "Service" },
+    { "pattern": "exception", "group": "Exception" },
+    { "pattern": "dto", "group": "Dto" },
+    { "pattern": "repository", "group": "Repository" },
+    { "pattern": "response", "group": "Response" },
+    { "pattern": "constant", "group": "Constant" }
+  ],
+
+  "groupOrder": [
+    "NestJS",
+    "Prisma",
+    "Service",
+    "Repository",
+    "Response",
+    "Dto",
+    "Exception",
+    "Constant",
+    "Any"
+  ],
+
+  "plugins": ["typescript"],
+  "sourceType": "module",
+  "commentType": "CommentBlock",
+  "extensions": [".js", ".ts", ".jsx", ".tsx"],
+
+  "watchDirs": [
+    "temp",
+    "../src"
+  ],
+  "ignoreDirs": [
+    "node_modules",
+    ".git",
+    "dist"
+  ]
+}
