@@ -1,0 +1,22 @@
+{
+    "name": "import-arrange",
+    "version": "1.0.0",
+    "description": "Import statement arranger and sorter",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node script/start.js",
+        "start:watch": "node script/watch.js",
+        "dev": "tsc --watch"
+    },
+    "dependencies": {
+        "@babel/generator": "^7.26.0",
+        "@babel/parser": "^7.26.0",
+        "chokidar": "^4.0.0"
+    },
+    "devDependencies": {
+        "@types/babel__generator": "^7.27.0",
+        "@types/node": "^22.0.0",
+        "typescript": "^5.7.0"
+    }
+}
